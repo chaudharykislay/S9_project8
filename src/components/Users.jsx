@@ -12,6 +12,8 @@ const Users = () => {
                 <Link to="/">Main Page</Link>
                 <Link to="/temperature">Weather Page</Link>
                 <br />
+                <br />
+                <br />
                 <h3>Welcome to API access via Axios - Weather Page!</h3>
             </div>
 

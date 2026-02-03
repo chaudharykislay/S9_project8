@@ -77,7 +77,8 @@ const Temperature = () => {
             <div className="head">
                 <Link to="/">Main Page</Link>
                 <Link to="/temperature">Weather Page</Link>
-                
+                <br />
+                <br />
                 <br />
                 <h3>Welcome to API access via Axios - Users Page!</h3>
             </div>
